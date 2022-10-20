@@ -9,6 +9,6 @@
 3. Documento:
 > [Proyecto1.pdf](https://github.com/BI-G15/Proyecto1/blob/main/Proyecto1.pdf)
 4. Presentación:
-> [presentacion.pptx](https://github.com/BI-G15/Proyecto1/blob/a765d843bfaee016655dcb8dcdb84d6bd01ac03b/Proyecto%201%20Etapa%201%20Presentaci%C3%B3n.pptx)
+> [presentacion.pptx](https://uniandes-my.sharepoint.com/:p:/g/personal/je_vergara_uniandes_edu_co/EcMF2AwtSRpAvPuE59MU2PMB0a4NYN4pyLMrv7VZoLRRaQ?e=9Wz03w)
 5. Video:
 > [video](https://youtu.be/KI8QZg7sKhU)
